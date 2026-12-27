@@ -386,6 +386,7 @@ Real software built in Blood.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.
 - [sangria](https://github.com/Nsttt/sangria) - PDF renderer with its own parser, fonts, image codecs, and rasterizer.
 - [systole](https://github.com/GabrielCoelhoCruz/systole) - Native macOS player for Spotify, Audius and local files, with timed lyrics and a menu bar player, written in Blood.
+- [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small image, video, audio, text and file tools, rewritten from QUANT.
 - [undermind](https://github.com/eznix86/undermind) - Process manager that runs a Procfile and cron jobs from one binary, written in Blood.
 - [vixen](https://github.com/adonm/vixen) - Multi-process web browser written in Blood on top of `blood-web`.
 
